@@ -11,10 +11,12 @@ Use Flutter 3.50.1 with Dart 3.14. From the repository root run `flutter pub get
 | Path | Responsibility |
 | --- | --- |
 | `lib/core/` | Shared failures, route definitions, adaptive layout and style or asset registries. |
-| `lib/features/` | Auth, delivery, map, wallet, dispatch, support and public tracking. Each has domain, infrastructure and presentation directories. |
+| `lib/features/` | Auth, delivery, map, wallet, dispatch, support, notifications and public tracking. Each has domain, infrastructure and presentation directories. |
 | `assets/` | App-owned images and icons. |
 | `test/`, `integration_test/` | Unit, widget and end-to-end checks as features land. |
 | `docs/decisions/`, `docs/steps/` | Architecture decisions and verified implementation history. |
+
+See the [feature layout decision](docs/decisions/001-feature-layout.md) for an example directory tree.
 
 ## First design milestone
 
